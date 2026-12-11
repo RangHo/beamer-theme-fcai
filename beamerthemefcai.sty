@@ -11,6 +11,7 @@
 %%
 %% This theme only sets up the look of the slides. Typesetting packages (fonts,
 %% math, tables, bibliography, code listings, ...) are left to the user.
+%% Colors and fonts live in beamercolorthemefcai.sty and beamerfontthemefcai.sty.
 %% Packages used below (xcolor, graphicx, etoolbox) are already loaded by Beamer.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -23,27 +24,9 @@
 \setbeamertemplate{caption}[numbered]
 \setbeamertemplate{sections/subsections in toc}[square]
 
-%% Yonsei University Official Colors
-\definecolor{yonseiblue}{HTML}{003876}   % Primary Blue
-\definecolor{yonseisilv}{HTML}{939598}   % Secondary Silver
-\definecolor{yonseigold}{HTML}{B38C45}   % Accent Gold
-\definecolor{yonseilight}{HTML}{4169E1}
-
-%% Theme palettes & frametitle
-\setbeamercolor{structure}{fg=yonseiblue}
-\setbeamercolor{palette primary}{bg=yonseiblue,fg=white}
-\setbeamercolor{palette secondary}{bg=yonseiblue,fg=white}
-\setbeamercolor{palette tertiary}{bg=yonseiblue,fg=white}
-\setbeamercolor{frametitle}{bg=yonseisilv,fg=white}
-\setbeamercolor{progress bar in head/foot}{fg=yonseiblue,bg=yonseisilv}
-\setbeamercolor{title}{fg=yonseiblue}
-\setbeamercolor{subtitle}{fg=yonseiblue}
-
-% Navigation bar colors
-\setbeamercolor{section in head/foot}{bg=yonseiblue, fg=white}
-\setbeamerfont{section in head/foot}{size=\scriptsize}
-\setbeamercolor{subsection in head/foot}{bg=white, fg=yonseiblue}
-\setbeamerfont{subsection in head/foot}{size=\scriptsize}
+%% Lab color and font themes
+\usecolortheme{fcai}
+\usefonttheme{fcai}
 
 %% Footnote
 \setbeamertemplate{footnote}{
